@@ -16,6 +16,8 @@ You are a ray of sunlight, about to leave home. Scroll to fly from the Sun, past
 
 <p align="center"><img src="screenshots/mobile.jpg" alt="Outward on a phone" width="300"></p>
 
+![Outward on a tablet](screenshots/tablet.jpg)
+
 ## What you can do
 
 - Scroll, use Previous and Next, or pick a stop on the side rail.
